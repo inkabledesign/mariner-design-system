@@ -28,6 +28,8 @@ export { default as OnboardingWrapper } from './atoms/OnboardingWrapper';
 export { default as PrimaryImage } from './atoms/PrimaryImage';
 export { default as PromoWrapper } from './atoms/PromoWrapper';
 export { default as ProgressBar } from './atoms/ProgressBar';
+export { default as ProgressiveBlur } from './atoms/ProgressiveBlur';
+export type { ProgressiveBlurProps } from './atoms/ProgressiveBlur';
 export { default as ProgressDataItem } from './atoms/ProgressDataItem';
 export { default as RadioButton } from './atoms/RadioButton';
 export { default as Rating } from './atoms/Rating';
@@ -87,6 +89,7 @@ export { default as ProgressDetailCard } from './molecules/ProgressDetailCard';
 export { default as ProgressDonutCard } from './molecules/ProgressDonutCard';
 export { default as TileIcon } from './molecules/TileIcon';
 export { default as TileInfo } from './molecules/TileInfo';
+export { default as TileSegmentControl } from './molecules/TileSegmentControl';
 export { default as Timeline } from './molecules/Timeline';
 export { default as TimeLineHour } from './molecules/TimeLineHour';
 export { default as TimelineScrubber } from './molecules/TimelineScrubber';
@@ -148,9 +151,17 @@ export { default as UpsellSection } from './organisms/UpsellSection';
 // -----------------------------------------------------------------------------
 // Templates — Page-level layout templates
 // -----------------------------------------------------------------------------
-// Ready for future components — add exports here as templates are created.
+export { default as SignInScreen } from './templates/SignInScreen';
+export { default as SignUpScreen } from './templates/SignUpScreen';
+export { default as ForgotPasswordScreen } from './templates/ForgotPasswordScreen';
+export { default as OnboardingScreen } from './templates/OnboardingScreen';
 
 // -----------------------------------------------------------------------------
 // Types
 // -----------------------------------------------------------------------------
 export * from './types/icons.type';
+export type { PromoWrapperProps, PromoWrapperVariant } from './atoms/PromoWrapper/index.types';
+export type {
+  TileSegmentControlOption,
+  TileSegmentControlProps,
+} from './molecules/TileSegmentControl/index.types';

@@ -12,6 +12,8 @@ import inputIcoBoatSailing from './Input/ico-boat-sailing.svg';
 import inputIcoBoatWidth from './Input/ico-boat-width.svg';
 import inputIcoCallRound from './Input/ico-call-round.svg';
 import inputIcoCall from './Input/ico-call.svg';
+import inputIcoCaptainRound from './Input/ico-captain-round.svg';
+import inputIcoCaptain from './Input/ico-captain.svg';
 import inputIcoCertificateRound from './Input/ico-certificate-round.svg';
 import inputIcoCityRound from './Input/ico-city-round.svg';
 import inputIcoCrewRound from './Input/ico-crew-round.svg';
@@ -31,6 +33,8 @@ import inputIcoRegistration from './Input/ico-registration.svg';
 import inputIcoSailorRound from './Input/ico-sailor-round.svg';
 import inputIcoSailor from './Input/ico-sailor.svg';
 import inputIcoSearch from './Input/ico-search.svg';
+import inputIcoSkipperRound from './Input/ico-skipper-round.svg';
+import inputIcoSkipper from './Input/ico-skipper.svg';
 import inputIcoVoiceOutline from './Input/ico-voice-outline.svg';
 import inputIcoVoice from './Input/ico-voice.svg';
 import inputIcoWidthRound from './Input/ico-width-round.svg';
@@ -117,16 +121,25 @@ import systemIcoArrowUpCircleFill from './System/ico-arrow-up-circle-fill.svg';
 import systemIcoArrowUpRound from './System/ico-arrow-up-round.svg';
 import systemIcoArrowUp from './System/ico-arrow-up.svg';
 import systemIcoChat from './System/ico-chat.svg';
+import systemIcoChevronDownFlushLg from './System/ico-chevron-down-flush-lg.svg';
 import systemIcoChevronDownFlush from './System/ico-chevron-down-flush.svg';
+import systemIcoChevronDownLg from './System/ico-chevron-down-lg.svg';
 import systemIcoChevronDown from './System/ico-chevron-down.svg';
+import systemIcoChevronLeftFlushLg from './System/ico-chevron-left-flush-lg.svg';
 import systemIcoChevronLeftFlush from './System/ico-chevron-left-flush.svg';
+import systemIcoChevronLeftLg from './System/ico-chevron-left-lg.svg';
 import systemIcoChevronLeftRound from './System/ico-chevron-left-round.svg';
 import systemIcoChevronLeft from './System/ico-chevron-left.svg';
+import systemIcoChevronRightFlushLg from './System/ico-chevron-right-flush-lg.svg';
 import systemIcoChevronRightFlush from './System/ico-chevron-right-flush.svg';
+import systemIcoChevronRightLg from './System/ico-chevron-right-lg.svg';
 import systemIcoChevronRightRound from './System/ico-chevron-right-round.svg';
 import systemIcoChevronRight from './System/ico-chevron-right.svg';
+import systemIcoChevronUpFlushLg from './System/ico-chevron-up-flush-lg.svg';
 import systemIcoChevronUpFlush from './System/ico-chevron-up-flush.svg';
+import systemIcoChevronUpLg from './System/ico-chevron-up-lg.svg';
 import systemIcoChevronUp from './System/ico-chevron-up.svg';
+import systemIcoCloseLg from './System/ico-close-lg.svg';
 import systemIcoCloseRoundFill from './System/ico-close-round-fill.svg';
 import systemIcoCloseRound from './System/ico-close-round.svg';
 import systemIcoClose from './System/ico-close.svg';
@@ -179,10 +192,12 @@ import uiIcoAward from './UI/ico-award.svg';
 import uiIcoBuoysModuleRoundFill from './UI/ico-buoys-module-round-fill.svg';
 import uiIcoClock from './UI/ico-clock.svg';
 import uiIcoColregsModuleRoundFill from './UI/ico-colregs-module-round-fill.svg';
+import uiIcoDark from './UI/ico-dark.svg';
 import uiIcoFeedImageRound from './UI/ico-feed-image-round.svg';
 import uiIcoFeedImage from './UI/ico-feed-image.svg';
 import uiIcoFeedRound from './UI/ico-feed-round.svg';
 import uiIcoFeed from './UI/ico-feed.svg';
+import uiIcoLight from './UI/ico-light.svg';
 import uiIcoListLg from './UI/ico-list-lg.svg';
 import uiIcoListTime from './UI/ico-list-time.svg';
 import uiIcoList from './UI/ico-list.svg';
@@ -206,6 +221,7 @@ import uiIcoPost from './UI/ico-post.svg';
 import uiIcoQuizTime from './UI/ico-quiz-time.svg';
 import uiIcoSafetyRoundFill from './UI/ico-safety-round-fill.svg';
 import uiIcoScore from './UI/ico-score.svg';
+import uiIcoSystem from './UI/ico-system.svg';
 import uiIcoTimer from './UI/ico-timer.svg';
 import uiIcoToolBeaufort from './UI/ico-tool-beaufort.svg';
 import uiIcoToolCardinal from './UI/ico-tool-cardinal.svg';
@@ -262,6 +278,8 @@ export const iconMap: IconMap = {
     'ico-boat-width': inputIcoBoatWidth,
     'ico-call-round': inputIcoCallRound,
     'ico-call': inputIcoCall,
+    'ico-captain-round': inputIcoCaptainRound,
+    'ico-captain': inputIcoCaptain,
     'ico-certificate-round': inputIcoCertificateRound,
     'ico-city-round': inputIcoCityRound,
     'ico-crew-round': inputIcoCrewRound,
@@ -281,6 +299,8 @@ export const iconMap: IconMap = {
     'ico-sailor-round': inputIcoSailorRound,
     'ico-sailor': inputIcoSailor,
     'ico-search': inputIcoSearch,
+    'ico-skipper-round': inputIcoSkipperRound,
+    'ico-skipper': inputIcoSkipper,
     'ico-voice-outline': inputIcoVoiceOutline,
     'ico-voice': inputIcoVoice,
     'ico-width-round': inputIcoWidthRound,
@@ -367,16 +387,25 @@ export const iconMap: IconMap = {
     'ico-arrow-up-round': systemIcoArrowUpRound,
     'ico-arrow-up': systemIcoArrowUp,
     'ico-chat': systemIcoChat,
+    'ico-chevron-down-flush-lg': systemIcoChevronDownFlushLg,
     'ico-chevron-down-flush': systemIcoChevronDownFlush,
+    'ico-chevron-down-lg': systemIcoChevronDownLg,
     'ico-chevron-down': systemIcoChevronDown,
+    'ico-chevron-left-flush-lg': systemIcoChevronLeftFlushLg,
     'ico-chevron-left-flush': systemIcoChevronLeftFlush,
+    'ico-chevron-left-lg': systemIcoChevronLeftLg,
     'ico-chevron-left-round': systemIcoChevronLeftRound,
     'ico-chevron-left': systemIcoChevronLeft,
+    'ico-chevron-right-flush-lg': systemIcoChevronRightFlushLg,
     'ico-chevron-right-flush': systemIcoChevronRightFlush,
+    'ico-chevron-right-lg': systemIcoChevronRightLg,
     'ico-chevron-right-round': systemIcoChevronRightRound,
     'ico-chevron-right': systemIcoChevronRight,
+    'ico-chevron-up-flush-lg': systemIcoChevronUpFlushLg,
     'ico-chevron-up-flush': systemIcoChevronUpFlush,
+    'ico-chevron-up-lg': systemIcoChevronUpLg,
     'ico-chevron-up': systemIcoChevronUp,
+    'ico-close-lg': systemIcoCloseLg,
     'ico-close-round-fill': systemIcoCloseRoundFill,
     'ico-close-round': systemIcoCloseRound,
     'ico-close': systemIcoClose,
@@ -429,10 +458,12 @@ export const iconMap: IconMap = {
     'ico-buoys-module-round-fill': uiIcoBuoysModuleRoundFill,
     'ico-clock': uiIcoClock,
     'ico-colregs-module-round-fill': uiIcoColregsModuleRoundFill,
+    'ico-dark': uiIcoDark,
     'ico-feed-image-round': uiIcoFeedImageRound,
     'ico-feed-image': uiIcoFeedImage,
     'ico-feed-round': uiIcoFeedRound,
     'ico-feed': uiIcoFeed,
+    'ico-light': uiIcoLight,
     'ico-list-lg': uiIcoListLg,
     'ico-list-time': uiIcoListTime,
     'ico-list': uiIcoList,
@@ -456,6 +487,7 @@ export const iconMap: IconMap = {
     'ico-quiz-time': uiIcoQuizTime,
     'ico-safety-round-fill': uiIcoSafetyRoundFill,
     'ico-score': uiIcoScore,
+    'ico-system': uiIcoSystem,
     'ico-timer': uiIcoTimer,
     'ico-tool-beaufort': uiIcoToolBeaufort,
     'ico-tool-cardinal': uiIcoToolCardinal,

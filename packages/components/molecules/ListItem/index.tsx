@@ -53,23 +53,27 @@ const RadioIndicator = ({ checked, onPress }: RadioIndicatorProps) => {
  */
 const ListItem = ({
   label,
+  labelColor = "text-brand-primary-100",
   title,
   caption,
   value,
   leading,
   leadingIconName,
+  leadingIconColor = "text-brand-primary-100",
   leadingProgress,
   avatarImageUrl,
   avatarIconName,
   trailing,
   trailingIconOne = "ico-chevron-right",
   trailingIconTwo,
+  trailingIconColor = "text-brand-primary-100",
   badgeLabel,
   badgeVariant = "primary",
   badgeIconName,
   checked = false,
   onToggle,
   onPress,
+  isLastItem = false,
   themeMode = "light",
   className = "",
 }: ListItemProps) => {
@@ -87,6 +91,7 @@ const ListItem = ({
   // default surface must be dropped entirely, since stylesheet order (not
   // className order) decides conflicting utilities.
   const surfaceClass = /(^|\s)bg-/.test(className) ? '' : 'bg-material-surface-light';
+  const borderClass = isLastItem ? '' : 'border-b border-brand-primary-10';
 
   const leadingContent = (() => {
     switch (leading) {
@@ -117,7 +122,7 @@ const ListItem = ({
             {leadingIconName && (
               <Icon
                 iconName={leadingIconName}
-                color="text-brand-primary-100"
+                color={leadingIconColor as any}
                 className="h-md w-md"
               />
             )}
@@ -144,7 +149,7 @@ const ListItem = ({
 
   const content = (
     <Row
-      className={`min-h-[52px] w-full items-center gap-md border-b border-brand-primary-10 ${surfaceClass} px-md py-sm ${className}`.trim()}
+      className={`min-h-[52px] w-full items-center gap-md ${borderClass} ${surfaceClass} px-md py-sm ${className}`.trim()}
     >
       {leadingContent && (
         <Row className="shrink-0 items-center gap-[10px]">{leadingContent}</Row>
@@ -155,7 +160,7 @@ const ListItem = ({
           <Row className="h-[18px] w-full items-center">
             <TextStyled
               textStyle="label"
-              className="text-left text-brand-primary-100"
+              className={`text-left ${labelColor}`}
             >
               {label}
             </TextStyled>
@@ -216,14 +221,14 @@ const ListItem = ({
           {trailing === "icon" && trailingIconTwo && (
             <Icon
               iconName={trailingIconTwo}
-              color="text-brand-primary-100"
+              color={trailingIconColor as any}
               className="h-md w-md"
             />
           )}
           {trailing === "icon" && (
             <Icon
               iconName={trailingIconOne}
-              color="text-brand-primary-100"
+              color={trailingIconColor as any}
               className="h-md w-md"
             />
           )}

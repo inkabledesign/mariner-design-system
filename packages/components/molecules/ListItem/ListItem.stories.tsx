@@ -126,3 +126,22 @@ export const Radio: Story = {
     );
   },
 };
+
+export const List: Story = {
+  args: { leading: undefined, leadingProgress: undefined },
+  render: (args) => {
+    const items = ["First item", "Second item", "Last item"];
+    return (
+      <ViewStyled className="w-full">
+        {items.map((title, index) => (
+          <ListItem
+            key={title}
+            {...args}
+            title={title}
+            isLastItem={index === items.length - 1}
+          />
+        ))}
+      </ViewStyled>
+    );
+  },
+};

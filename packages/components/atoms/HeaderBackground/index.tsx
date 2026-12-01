@@ -22,6 +22,7 @@ const HeaderBackground = ({
   textureLeftSource,
   textureRightSource,
   size = 124,
+  tintColor,
   className = '',
 }: HeaderBackgroundProps) => {
   return (
@@ -31,6 +32,7 @@ const HeaderBackground = ({
           source={textureLeftSource}
           style={{ width: size, aspectRatio: 1 }}
           contentFit="cover"
+          tintColor={tintColor}
         />
       )}
       {textureRightSource && (
@@ -38,6 +40,7 @@ const HeaderBackground = ({
           source={textureRightSource}
           style={{ width: size, aspectRatio: 1 }}
           contentFit="cover"
+          tintColor={tintColor}
         />
       )}
     </Row>

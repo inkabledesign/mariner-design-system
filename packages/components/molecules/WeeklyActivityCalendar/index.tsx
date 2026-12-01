@@ -16,7 +16,7 @@ import type { WeeklyActivityCalendarProps } from './index.types';
  */
 const WeeklyActivityCalendar = ({ days, className = '' }: WeeklyActivityCalendarProps) => (
   <Column
-    className={`flex-1 bg-material-surface-0 border border-brand-primary-20 rounded-lg ${className}`.trim()}
+    className={`flex-1 bg-material-surface-0 border border-brand-primary-20  ${className}`.trim()}
   >
     <Row className="flex-1 items-center">
       {days.map((day, index) => (

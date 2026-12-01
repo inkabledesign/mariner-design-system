@@ -28,30 +28,34 @@ const PromoWrapper = ({
   subHeadline,
   variant = 'primary',
   imageSource,
+  background,
+  radius = 'xl',
   className = '',
 }: PromoWrapperProps) => {
   const classes = variantClasses[variant];
 
   return (
     <ViewStyled
-      className={`w-full flex-1 bg-material-surface-100 border border-brand-material-20 rounded-xl overflow-hidden ${classes.bg} ${className}`.trim()}
+      className={`w-full flex-1  border border-brand-primary-20 rounded-${radius} overflow-hidden ${classes.bg} ${className}`.trim()}
     >
-      {imageSource && (
-        <ExpoImage
-          source={imageSource}
-          style={{ position: 'absolute', top: 0, left: 0, width: '100%', aspectRatio: 1 }}
-          contentFit="cover"
-        />
-      )}
-      <Column className="relative pb-xxl">
-        <ViewStyled className="relative z-20 px-lg py-xl gap-md flex-col items-start justify-start">
+      {background
+        ? background
+        : imageSource && (
+            <ExpoImage
+              source={imageSource}
+              style={{ position: 'absolute', top: 0, left: 0, width: '100%', aspectRatio: 1 }}
+              contentFit="cover"
+            />
+          )}
+      <Column className="relative pb-md">
+        <ViewStyled className="relative z-20 px-lg pt-xl  gap-md flex-col items-start justify-start">
           {headline && (
-            <TextStyled textStyle="heading3" className={classes.text}>
+            <TextStyled textStyle="heading4" className={classes.text}>
               {headline}
             </TextStyled>
           )}
           {subHeadline && (
-            <TextStyled textStyle="heading5" fontWeight="300" className={classes.text}>
+            <TextStyled textStyle="body" fontWeight="300" className={classes.text}>
               {subHeadline}
             </TextStyled>
           )}

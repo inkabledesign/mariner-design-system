@@ -20,38 +20,32 @@ import type { EssentialToolsSectionProps } from './index.types';
  */
 const EssentialToolsSection = ({
   tools,
-  title = 'Essential tools',
   className = '',
 }: EssentialToolsSectionProps) => (
   <Column className={`gap-sm ${className}`.trim()}>
-    {title && (
-      <ViewStyled className="px-sm">
-        <TextStyled textStyle="heading5" className="text-material-surface-100">
-          {title}
-        </TextStyled>
-      </ViewStyled>
-    )}
-    <ViewStyled className="px-md">
-      <Row className="flex-wrap -mx-xs">
+  
+      <Column className="w-full max-w-[600px] mx-auto">
         {tools.map(tool => (
-          <ViewStyled key={tool.id} className="w-1/2 px-xs pb-md">
+          <ViewStyled key={tool.id} className="w-full pb-md">
             <PressableStyled onPress={tool.onPress}>
-              <Column className="gap-xs rounded-md bg-material-surface-0 border border-brand-accent-20 p-md">
-                <Icon iconName={tool.iconName} color="text-brand-primary-100" className="w-12 h-12" />
-                <TextStyled textStyle="heading6" className="text-material-surface-100">
-                  {tool.title}
-                </TextStyled>
-                {tool.description && (
-                  <TextStyled textStyle="footnote" className="text-material-surface-60">
-                    {tool.description}
+              <Row className="gap-md rounded-sm bg-material-surface-0 border border-brand-accent-20 p-md">
+                <ViewStyled className="bg-material-surface-light">
+                  <Icon iconName={tool.iconName} color="text-text-dark-primary" className="w-12 h-12" />
+                </ViewStyled>
+                <Column className="">
+                  <TextStyled textStyle="heading5" className="text-material-surface-100">
+                    {tool.title}
                   </TextStyled>
-                )}
-              </Column>
+                  <TextStyled textStyle="footnote" className="text-material-surface-60">
+                    {tool.description || 'Description'}
+                  </TextStyled>
+                </Column>
+              </Row>
             </PressableStyled>
           </ViewStyled>
         ))}
-      </Row>
-    </ViewStyled>
+      </Column>
+    
   </Column>
 );
 

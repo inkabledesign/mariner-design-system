@@ -1,5 +1,7 @@
 // =============================================================================
 // Templates — Page-level layout templates
 // =============================================================================
-// Add template exports here as they are created.
-// Example: export { default as DashboardTemplate } from './DashboardTemplate';
+export { default as SignInScreen } from './SignInScreen';
+export { default as SignUpScreen } from './SignUpScreen';
+export { default as ForgotPasswordScreen } from './ForgotPasswordScreen';
+export { default as OnboardingScreen } from './OnboardingScreen';

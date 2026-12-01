@@ -9,7 +9,10 @@ const marinerPackages = [
 
 const appOwnedPackages = [
   ...marinerPackages,
+  "@react-native-masked-view/masked-view",
+  "expo-blur",
   "expo-image",
+  "expo-linear-gradient",
   "nativewind",
   "react",
   "react-native",

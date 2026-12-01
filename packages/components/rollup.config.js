@@ -45,7 +45,7 @@ export default {
       extensions: ['.ts', '.tsx', '.js', '.jsx', '.json'],
       preferBuiltins: false,
       // Don't resolve external packages (keep @inkabledesign/* and RN libs external)
-      resolveOnly: [/^(?!react|react-native|expo-image|@inkabledesign)/]
+      resolveOnly: [/^(?!react|react-native|expo-image|expo-blur|expo-linear-gradient|@inkabledesign|@react-native-masked-view)/]
     }),
     commonjs(),
     json(),
@@ -76,6 +76,9 @@ export default {
     'react-native-gesture-handler',
     'react-native-safe-area-context',
     'expo-image',
+    'expo-blur',
+    'expo-linear-gradient',
+    '@react-native-masked-view/masked-view',
     'nativewind',
     'tailwindcss',
     '@inkabledesign/mariner-theme',

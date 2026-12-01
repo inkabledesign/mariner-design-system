@@ -24,7 +24,7 @@ const TileCalendarDay = ({
     : isFuture
       ? 'text-material-surface-40'
       : 'text-material-surface-60';
-  const outline = isActive ? 'rounded-md border border-brand-primary-100' : '';
+  const outline = isActive ? 'rounded-sm border border-brand-primary-100' : '';
   const iconBg = isCompleted
     ? isActive
       ? 'bg-brand-primary-100'

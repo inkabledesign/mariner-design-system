@@ -11,6 +11,9 @@ export interface ListItemProps {
   /** Small label above the title (brand-primary). Rendered when provided. */
   label?: string;
 
+  /** Tailwind text colour class for the label. @default 'text-brand-primary-100' */
+  labelColor?: string;
+
   /** Main title text. Rendered when provided. */
   title?: string;
 
@@ -25,6 +28,9 @@ export interface ListItemProps {
 
   /** Leading icon glyph, centered inside the leading slot / progress ring (leading="icon"). Rendered when provided. */
   leadingIconName?: IconName;
+
+  /** Tailwind text colour class for the leading icon. @default 'text-brand-primary-100' */
+  leadingIconColor?: string;
 
   /**
    * Progress percentage for the ring in the leading slot (leading="icon").
@@ -47,6 +53,9 @@ export interface ListItemProps {
   /** Secondary trailing icon glyph, rendered left of icon one when provided (trailing="icon"). */
   trailingIconTwo?: IconName;
 
+  /** Tailwind text colour class for the trailing icons. @default 'text-brand-primary-100' */
+  trailingIconColor?: string;
+
   /** Trailing badge label. A sm Badge renders between the trailing control and icons when provided. */
   badgeLabel?: string;
 
@@ -64,6 +73,9 @@ export interface ListItemProps {
 
   /** Row press handler. */
   onPress?: () => void;
+
+  /** Last item in a list — suppresses the bottom divider. */
+  isLastItem?: boolean;
 
   /** Theme mode for nested control color resolution @default 'light' */
   themeMode?: 'light' | 'dark';

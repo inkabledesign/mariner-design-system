@@ -34,12 +34,6 @@ export interface EssentialToolsSectionProps {
   tools: EssentialTool[];
 
   /**
-   * Section title.
-   * @default 'Essential tools'
-   */
-  title?: string;
-
-  /**
    * Additional Tailwind classes for the container.
    */
   className?: string;

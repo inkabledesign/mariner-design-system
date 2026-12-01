@@ -1,7 +1,7 @@
 {
   "mobile-sm": {
     "text": {
-      "heading1": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 38, "lineHeight": 42, "letterSpacing": -0.47 },
+      "heading1": { "fontFamily": "Montserrat-Light", "fontWeight": "300", "fontSize": 38, "lineHeight": 42, "letterSpacing": -0.47 },
       "heading2": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 32, "lineHeight": 36, "letterSpacing": -0.5 },
       "heading3": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 27, "lineHeight": 32, "letterSpacing": -0.47 },
       "heading4": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 23, "lineHeight": 28, "letterSpacing": -0.47 },
@@ -15,14 +15,14 @@
       "button": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 16, "lineHeight": 16, "letterSpacing": 0 },
       "button-sml": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 13, "lineHeight": 13, "letterSpacing": 0 },
       "footnote": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 13, "lineHeight": 22, "letterSpacing": 0 },
-      "caption": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 11, "lineHeight": 17, "letterSpacing": 0 },
-      "number": { "fontFamily": "SpaceMono-Bold", "fontWeight": "700", "fontSize": 13, "lineHeight": 15, "letterSpacing": 0 },
-      "label": { "fontFamily": "SpaceMono-Regular", "fontWeight": "400", "fontSize": 11, "lineHeight": 15, "letterSpacing": 0 }
+      "caption": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 12, "lineHeight": 17, "letterSpacing": 0 },
+      "number": { "fontFamily": "SpaceMono-Regular", "fontWeight": "400", "fontSize": 13, "lineHeight": 15, "letterSpacing": 0 },
+      "label": { "fontFamily": "SpaceMono-Regular", "fontWeight": "300", "fontSize": 12, "lineHeight": 15, "letterSpacing": 0 }
     }
   },
   "tablet-md": {
     "text": {
-      "heading1": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 51, "lineHeight": 56, "letterSpacing": -0.47 },
+      "heading1": { "fontFamily": "Montserrat-Light", "fontWeight": "300", "fontSize": 51, "lineHeight": 56, "letterSpacing": -0.47 },
       "heading2": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 40, "lineHeight": 45, "letterSpacing": -0.5 },
       "heading3": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 32, "lineHeight": 37, "letterSpacing": -0.47 },
       "heading4": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 25, "lineHeight": 31, "letterSpacing": -0.47 },
@@ -37,13 +37,13 @@
       "button-sml": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 13, "lineHeight": 13, "letterSpacing": 0 },
       "footnote": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 13, "lineHeight": 22, "letterSpacing": 0 },
       "caption": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 12, "lineHeight": 18, "letterSpacing": 0 },
-      "number": { "fontFamily": "SpaceMono-Bold", "fontWeight": "700", "fontSize": 13, "lineHeight": 15, "letterSpacing": 0 },
-      "label": { "fontFamily": "SpaceMono-Regular", "fontWeight": "400", "fontSize": 12, "lineHeight": 16, "letterSpacing": 0 }
+      "number": { "fontFamily": "SpaceMono-Regular", "fontWeight": "400", "fontSize": 13, "lineHeight": 15, "letterSpacing": 0 },
+      "label": { "fontFamily": "SpaceMono-Regular", "fontWeight": "300", "fontSize": 12, "lineHeight": 16, "letterSpacing": 0 }
     }
   },
   "desktop-sm": {
     "text": {
-      "heading1": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 60, "lineHeight": 66, "letterSpacing": -0.47 },
+      "heading1": { "fontFamily": "Montserrat-Light", "fontWeight": "300", "fontSize": 60, "lineHeight": 66, "letterSpacing": -0.47 },
       "heading2": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 51, "lineHeight": 57, "letterSpacing": -0.5 },
       "heading3": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 38, "lineHeight": 44, "letterSpacing": -0.47 },
       "heading4": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 29, "lineHeight": 35, "letterSpacing": -0.47 },
@@ -57,14 +57,14 @@
       "button": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 16, "lineHeight": 16, "letterSpacing": 0 },
       "button-sml": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 13, "lineHeight": 13, "letterSpacing": 0 },
       "footnote": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 14, "lineHeight": 22, "letterSpacing": 0 },
-      "caption": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 13, "lineHeight": 20, "letterSpacing": 0 },
-      "number": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 14, "lineHeight": 14, "letterSpacing": 0 },
-      "label": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 12, "lineHeight": 16, "letterSpacing": 0 }
+      "caption": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 12, "lineHeight": 20, "letterSpacing": 0 },
+      "number": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 14, "lineHeight": 14, "letterSpacing": 0 },
+      "label": { "fontFamily": "Montserrat-Light", "fontWeight": "300", "fontSize": 12, "lineHeight": 16, "letterSpacing": 0 }
     }
   },
   "desktop-lg": {
     "text": {
-      "heading1": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 60, "lineHeight": 66, "letterSpacing": -0.47 },
+      "heading1": { "fontFamily": "Montserrat-Light", "fontWeight": "300", "fontSize": 60, "lineHeight": 66, "letterSpacing": -0.47 },
       "heading2": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 51, "lineHeight": 57, "letterSpacing": -0.5 },
       "heading3": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 38, "lineHeight": 44, "letterSpacing": -0.47 },
       "heading4": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 29, "lineHeight": 35, "letterSpacing": -0.47 },
@@ -78,9 +78,9 @@
       "button": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 16, "lineHeight": 16, "letterSpacing": 0 },
       "button-sml": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 13, "lineHeight": 13, "letterSpacing": 0 },
       "footnote": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 14, "lineHeight": 22, "letterSpacing": 0 },
-      "caption": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 13, "lineHeight": 20, "letterSpacing": 0 },
-      "number": { "fontFamily": "Montserrat-Bold", "fontWeight": "700", "fontSize": 14, "lineHeight": 14, "letterSpacing": 0 },
-      "label": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 12, "lineHeight": 16, "letterSpacing": 0 }
+      "caption": { "fontFamily": "Montserrat-SemiBold", "fontWeight": "600", "fontSize": 12, "lineHeight": 20, "letterSpacing": 0 },
+      "number": { "fontFamily": "Montserrat-Regular", "fontWeight": "400", "fontSize": 14, "lineHeight": 14, "letterSpacing": 0 },
+      "label": { "fontFamily": "Montserrat-Light", "fontWeight": "300", "fontSize": 12, "lineHeight": 16, "letterSpacing": 0 }
     }
   }
 }

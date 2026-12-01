@@ -19,9 +19,9 @@ const AnimatedView = createAnimatedComponent(View);
 // Figma HeaderModule: expanded avatar block is 108px (pt-md + 72 avatar + mb-md + pb-md);
 // collapsed it is 48px — the 0.6-scaled avatar (43px) sits level with the top-bar buttons.
 const AVATAR_BLOCK_EXPANDED = 108;
-const AVATAR_BLOCK_COLLAPSED = 48;
+const AVATAR_BLOCK_COLLAPSED =96;
 // Offset that keeps the scaled avatar centred in the collapsed box
-const AVATAR_COLLAPSED_SHIFT = -26;
+const AVATAR_COLLAPSED_SHIFT = -24;
 // Figma HeaderSection: the top bar row (Header/TopBar) is 44px and sits between
 // the status bar and the sheet content — reserve it when there is no top section.
 const TOP_BAR_HEIGHT = 44;
@@ -104,10 +104,10 @@ const HeaderTopSheet = ({
     if (!animatedPositionY) return {};
     const positionValue = animatedPositionY.value;
     if (!isValidValue(positionValue)) return {};
-    const progress = Math.max(0, Math.min(1, (positionValue - 102) / 68));
+    const progress = Math.max(0, Math.min(1, (positionValue - 122) / 96));
     return {
-      opacity: progress,
-      transform: [{ translateY: -44 + progress * 44 }, { scale: 0.8 + progress * 0.2 }],
+      opacity: 1,
+      transform: [{ translateY: -44 + (progress + 0.1) * 44 }, { scale: 0.9 + progress * 0.1 }],
     };
   });
 
@@ -145,6 +145,7 @@ const HeaderTopSheet = ({
           shadowOpacity: 0.1,
           shadowRadius: 10,
           elevation: 4,
+      
         },
         animatedContainerStyle,
         style,
@@ -163,6 +164,7 @@ const HeaderTopSheet = ({
             borderColor,
             borderBottomLeftRadius: sheetRadius,
             borderBottomRightRadius: sheetRadius,
+           
           },
           animatedContainerStyle,
         ]}
@@ -191,7 +193,7 @@ const HeaderTopSheet = ({
           {title && (
             <TextStyled
               text={title}
-              textStyle="heading6"
+              textStyle="heading5"
               colorCategory="brand"
               colorName="primary"
               colorVariant="100"
@@ -221,7 +223,7 @@ const HeaderTopSheet = ({
                 {subtitle && (
                   <TextStyled
                     text={subtitle}
-                    textStyle="caption"
+                    textStyle="body"
                     colorCategory="brand"
                     colorName="primary"
                     colorVariant="100"

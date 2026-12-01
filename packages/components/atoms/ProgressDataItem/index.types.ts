@@ -1,3 +1,5 @@
+import { TypographyTextScale } from "@inkabledesign/mariner-theme";
+
 export interface ProgressDataItemProps {
   /**
    * The large stat value (e.g. "51").
@@ -13,4 +15,5 @@ export interface ProgressDataItemProps {
    * Additional Tailwind classes for the container.
    */
   className?: string;
+  textStyle?: keyof TypographyTextScale;
 }

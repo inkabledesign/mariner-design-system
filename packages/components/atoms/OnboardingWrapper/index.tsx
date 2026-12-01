@@ -19,21 +19,23 @@ const OnboardingWrapper = ({
   textureLeftSource,
 }: OnboardingWrapperProps) => {
   const { width } = useWindowDimensions();
+
   const textureStyle = {
-    width: width * 0.5,
-    aspectRatio: 1,
+    width: 180,
+    height: 180,
+    // aspectRatio: 1,
     position: 'absolute' as const,
     zIndex: -1,
   };
 
   return (
-    <ViewStyled className="flex-1 relative bg-brand-primary-100 z-0">
+    <ViewStyled className="flex-1 w-full relative bg-brand-primary-100 z-0">
       {textureRightSource && (
         <ExpoImage
           source={textureRightSource}
-          style={{ ...textureStyle, top: 0, right: 0 }}
+          style={{ ...textureStyle, top: 0, right: 0}}
           transition={100}
-          contentFit="contain"
+          contentFit="cover"
           contentPosition="center"
           placeholder="blur"
         />

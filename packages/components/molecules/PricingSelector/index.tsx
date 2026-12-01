@@ -64,7 +64,7 @@ const PricingSelector = ({
         <Row className={`w-full rounded-md border border-brand-primary-20 overflow-hidden ${className}`.trim()}>
           {pricingData.map((item, index) => (
             <React.Fragment key={item.id}>
-              {index > 0 && <ViewStyled className="w-px h-full bg-material-surface-10" />}
+              {index > 0 && <ViewStyled className="w-px self-stretch bg-material-surface-10" />}
               <TilePrice
                 title={item.title}
                 price={item.price}

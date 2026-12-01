@@ -10,12 +10,11 @@ import type { SegmentProps } from './index.types';
 const Segment = ({
   children,
   className = '',
-  hasTitle = true,
-  title = 'My account',
+  title 
 }: SegmentProps) => (
   <Column className={`w-full items-start gap-sm ${className}`.trim()}>
-    {hasTitle && (
-      <TextStyled textStyle="body" className="w-full text-text-dark-secondary">
+    {title && (
+      <TextStyled textStyle="heading6" className="w-full text-text-dark-secondary">
         {title}
       </TextStyled>
     )}

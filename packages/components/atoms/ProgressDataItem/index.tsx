@@ -2,6 +2,7 @@ import React from 'react';
 import Column from '../Column';
 import TextStyled from '../TextStyled';
 import type { ProgressDataItemProps } from './index.types';
+import ViewStyled from '../ViewStyled';
 
 /**
  * ProgressDataItem Component (Atom)
@@ -12,15 +13,15 @@ import type { ProgressDataItemProps } from './index.types';
  * @example
  * <ProgressDataItem value={51} label="Total" />
  */
-const ProgressDataItem = ({ value, label, className = '' }: ProgressDataItemProps) => (
-  <Column className={`items-center gap-xs ${className}`.trim()}>
-    <TextStyled textStyle="heading2" className="text-material-surface-100">
+const ProgressDataItem = ({ value, label, className = '', textStyle = 'heading2' }: ProgressDataItemProps) => (
+  <ViewStyled className={`items-center  ${className}`.trim()}>
+    <TextStyled textStyle={textStyle} className="text-material-surface-100">
       {String(value)}
     </TextStyled>
     <TextStyled textStyle="footnote" className="text-material-surface-100">
       {label}
     </TextStyled>
-  </Column>
+  </ViewStyled>
 );
 
 export default ProgressDataItem;

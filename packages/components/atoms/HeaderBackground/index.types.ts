@@ -20,6 +20,12 @@ export interface HeaderBackgroundProps {
   size?: number;
 
   /**
+   * Tint applied to both textures — e.g. a dark `surface-100` tint on light
+   * fills where a white-alpha texture would disappear.
+   */
+  tintColor?: string;
+
+  /**
    * Additional Tailwind classes for the container row.
    */
   className?: string;
